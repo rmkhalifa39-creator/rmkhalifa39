@@ -1,32 +1,39 @@
 # Hi, I'm Ramiz Khalifa 👋
 
-### IT Technical Support Team Lead | SaaS Operations | Technical Troubleshooting
+### IT & SaaS Technical Support Leader | Team Management | Technical Operations
 
 Welcome to my GitHub profile!
 
-I'm an IT professional with 9+ years of experience in Technical Support, SaaS Operations, Customer Support Management and Technical Troubleshooting.
+I'm an IT professional with **9+ years of experience** in Technical Support, SaaS Operations, Customer Support and Technical Team Management.
 
-Currently working as a Technical Support Team Lead at Uffizio, where I focus on support operations, team coordination, customer escalations and delivering effective technical solutions.
+Currently working as a Technical Support Lead at Uffizio, leading a team of 10+ support professionals and focusing on delivering effective technical solutions, improving support operations and maintaining customer satisfaction.
 
-## 💼 Professional Overview
+## 💼 Professional Experience
 
-- Leading and coordinating a technical support team.
-- Managing L1/L2 technical support and escalations.
-- Handling customer issues and incident resolution.
+- Leading and managing a technical support team of 10+ members.
+- Managing L2 technical escalations and complex customer issues.
 - Monitoring SLA performance and support operations.
-- Collaborating with Development and QA teams.
-- Supporting product testing and troubleshooting.
-- Creating technical documentation and knowledge resources.
-- Improving support processes and operational efficiency.
+- Handling customer support and issue resolution.
+- Training, mentoring and developing team members.
+- Preparing operational reports and performance analytics.
+- Coordinating with internal teams to improve issue resolution.
+- Driving continuous improvements in support processes.
 
-## 🛠️ Technical Skills & Tools
+## 🛠️ Skills & Technologies
 
-**IT & Support**
+**Technical Support & Operations**
 - Technical Troubleshooting
-- Incident Management
-- L1/L2 Support
+- L1/L2 Support Operations
+- Incident & Escalation Management
 - SLA Management
-- Customer Escalation Management
+- Customer Experience Management
+
+**Leadership & Management**
+- Team Leadership
+- Training & Mentoring
+- Performance Monitoring
+- Reporting & Analytics
+- Process Improvement
 
 **Tools & Platforms**
 - Jira
@@ -35,28 +42,37 @@ Currently working as a Technical Support Team Lead at Uffizio, where I focus on 
 - Linux (Learning)
 - Git & GitHub (Learning)
 
-**Technical Interests**
-- Linux Administration
-- Python Automation
-- API Testing
-- SaaS Technologies
-- IT Operations
-
 ## 📚 Currently Learning
 
-- Linux fundamentals and command-line operations.
-- Git and GitHub.
-- Python programming.
-- Basic scripting and automation.
-- API testing and troubleshooting.
+I'm continuously expanding my technical knowledge and practical skills.
 
-## 🚀 My GitHub Goals
+- Linux Administration & Command Line
+- Git & GitHub
+- Python Programming
+- IT Automation
+- API Testing
+- Technical Documentation
 
-I use this space to document my technical learning journey, share practical IT knowledge, build small automation projects and improve my technical capabilities.
+## 🚀 My Projects
 
-## 🤝 Connect With Me
+I use GitHub to document my technical learning journey and build practical projects.
 
-- LinkedIn: www.linkedin.com/in/khalifa-ramiz-154bb668
-- GitHub: https://github.com/rmkhalifa39
+- Linux command-line practice
+- IT troubleshooting documentation
+- Technical support SOPs
+- Python automation scripts
+- API testing exercises
 
-Always learning. Always improving. 🚀
+## 🎯 My Professional Goal
+
+To combine my experience in IT leadership and SaaS support operations with hands-on technical skills in Linux, automation and software technologies.
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with IT professionals, technology enthusiasts and SaaS communities.
+
+**GitHub:** https://github.com/rmkhalifa39
+
+---
+
+*Leadership | Continuous Learning | Technical Excellence* 🚀
